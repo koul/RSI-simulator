@@ -106,4 +106,4 @@ For a single-file site, copy `dist/index.html` to the root of a separate publish
 
 ## Further reading
 
-[Experiment guide](EXPERIMENTS.md) · [Methodology](METHODOLOGY.md) · [Architecture](ARCHITECTURE.md) · [Version 3 measurement guide](V3.md)
+[Experiment guide](EXPERIMENTS.md) · [Methodology](METHODOLOGY.md) · [Architecture](ARCHITECTURE.md) · [Measurement guide](V3.md)
