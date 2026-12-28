@@ -1,38 +1,77 @@
-# RSI Playground · Version 3
+<p align="center"><img src="mark.svg" width="54" alt=""></p>
+<h1 align="center">RSI Playground</h1>
+<p align="center"><strong>Should an agent spend its next move solving the maze or improving how it learns?</strong></p>
+<p align="center">
+  <a href="https://github.com/koul/RSI-simulator/raw/refs/heads/main/dist/index.html"><strong>Download the simulator</strong></a> &nbsp; · &nbsp;
+  <a href="evidence/v3.mp4">Watch the walkthrough</a> &nbsp; · &nbsp;
+  <a href="#try-an-experiment">Try an experiment</a>
+</p>
 
-[New features and measurement guide](V3.md) · [Watch the walkthrough](evidence/v3.mp4)
+[![Compute Race on maze 26 of 48. Four agents trace different routes through the same maze under a budget of 16,000 work units each.](evidence/compute-race.png)](evidence/compute-race.png)
 
-Both experiments start with equal information. Use the learning diagrams, discovery spotlight and Analysis panel to inspect what changed and how much it cost.
+**Maze 26, seed 188.** The Self-Improver reaches the goal in **62 steps**. The Learner takes **106**. Yet the Self-Improver still trails by **0.04 points** across the course. Can it close the gap before maze 48?
 
-**Experiment 02 · Compute Race** opens by default. Watch four agents work within the same per-maze cap, track the first break-even point and inspect what each strategy trial costs. See [the protocol, benchmark and limitations](COMPUTE-RACE.md).
+## Try an experiment
 
-![Compute Race](evidence/race-desktop.png)
+Open the downloaded `index.html` in a modern browser. Everything runs locally, even offline. Both experiments start at **5×**. Playback speed changes the animation while the compute budget stays fixed.
 
-## Experiment 01 · Maze Intelligence
+### 02 · Compute Race
 
-Select it from the experiment menu, or append #classic to the hosted URL. Both experiments start at 5×. Selecting the current experiment closes the menu. Switching experiments starts a new run.
+Start here to see whether better strategies repay the work it takes to discover them.
 
-**Can AI get better at getting better?** Four agents share a seeded maze. Change the walls, inspect what each agent knows, and test an evolved improvement rule against its ancestor.
+1. **Finish the race.** The demo opens on maze 26. Use the double arrow to finish all 48, or reset to watch from maze one.
+2. **Change the comparison.** Switch the baseline from the Learner to the Strategist on the break-even chart. A positive gap means the Self-Improver leads on cumulative score.
+3. **Test the result.** Run **Paired trials** across 5, 10 or 30 seeds. Check whether the lead survives a different set of mazes.
 
-[Watch the demo](evidence/demo.mp4) · [Methods](METHODOLOGY.md) · [Experiment guide](EXPERIMENTS.md) · [Measured results](BENCHMARK.md) · [Limits](LIMITATIONS.md)
+Each solved maze earns **optimal route cost ÷ best completed route cost**. An optimal route earns one point. An unsolved maze earns zero. On weighted terrain, a longer route can cost less.
 
-![The four agents solving the same maze](evidence/1440x900.png)
+### 01 · Maze Intelligence
 
-## Publish on GitHub Pages
+Open the experiment menu next to **RSI Playground** and choose **Maze Intelligence**. Switching experiments starts a fresh run.
 
-1. Push this project to the main branch, keeping the source index.html and its assets together.
-2. Under **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/ (root)**, then save.
-3. Use the website address shown by Pages once deployment finishes. Opening the HTML on github.com shows source. The Pages URL runs the app.
+Pause and select a cell to inspect what each agent has learned. Use the pencil to change a wall, then watch which agents adapt. For a guided test, open **Presets → The Better Improver Test** to compare the current improvement rule with its ancestor.
 
-For a single-file deployment, copy dist/index.html to the root of a separate publishing branch as index.html and select that branch in Pages. No build service, server application, API key, tracking or runtime downloads are needed.
+<details>
+<summary><strong>Maze controls and shortcuts</strong></summary>
 
-## Run locally
+- The hollow circle marks the start, the bright dot marks the agent, and the gold diamond marks the goal.
+- Press **Space** to play or pause and **Esc** to leave cinematic mode. On a phone, swipe between agents.
+- Advance one step, episode or generation at a time. **Reset** returns to a paused start. The seed 188 demo begins after 16 episodes and 36 additional ticks.
+- The experiment menu switches modes. **Presets** contains the 12 challenges within Maze Intelligence.
 
-Open dist/index.html in a modern browser, or serve the project folder with `python3 -m http.server 4173` and visit http://localhost:4173/. Use HTTP for share links and accurate deployment testing. The unbundled source uses a main-thread fallback on file URLs.
+[View Maze Intelligence](evidence/1440x900.png) · [Watch the demo](evidence/demo.mp4)
 
-## Build and verify
+</details>
 
-Node 22+ and Python 3 are sufficient for development. The only npm dependencies are development tools.
+## What changes when an agent learns?
+
+| Agent | How it spends its budget |
+| --- | --- |
+| **Planner** | Builds a local map and uses A* to replan as it discovers walls. |
+| **Learner** | Updates the estimated value of each move using fixed Q-learning settings. |
+| **Strategist** | Tests learning strategies on a fixed schedule. |
+| **Self-Improver** | Tests strategies and can also change the rule that guides future searches. |
+
+That last step is the playground’s model of **recursive self-improvement (RSI)**. The agent can change how it searches within a defined set of rules. Every trial uses work it could have spent on the maze, so a simpler agent can win. Work units estimate algorithmic effort. They do not measure CPU time or FLOPs.
+
+[How the algorithms work](ALGORITHMS.md) · [Compute Race scoring](COMPUTE-RACE.md) · [Measured results](BENCHMARK.md) · [Limitations](LIMITATIONS.md)
+
+## Run from source
+
+For shareable configuration links, serve the project over HTTP with Python 3.
+
+```sh
+git clone https://github.com/koul/RSI-simulator.git
+cd RSI-simulator
+python3 -m http.server 4173
+```
+
+Open [Compute Race](http://localhost:4173/) or [Maze Intelligence](http://localhost:4173/#classic). Shared links reproduce the setup. Use **Export** to keep a record of a run.
+
+<details>
+<summary><strong>Build, test and benchmark</strong></summary>
+
+Use Node.js 22+ and Python 3. The npm dependencies are for development only.
 
 ```sh
 npm ci
@@ -40,24 +79,31 @@ npm test
 npm run build
 node tests/benchmark.cjs
 node tests/race-benchmark.cjs
-npm start
 ```
 
-In a second terminal, run the browser suite against the served build.
+The build regenerates `dist/index.html`. With the server running on port 4173, run the browser checks in a second terminal.
 
 ```sh
 npx playwright install chromium
 URL=http://localhost:4173/dist/ npm run browser
 node tests/race-browser.cjs
 node tests/insights-browser.cjs
+node tests/swipe.cjs
 ```
 
-Set CHROME to an existing Chromium executable if needed. The test defaults to /usr/bin/chromium when available. Set BROWSER=webkit or BROWSER=firefox for another installed Playwright engine. Browser tests write six full-page screenshots into evidence for Chromium. Rebuilding regenerates dist/index.html. Include the font license if redistributing the separate font.
+Set `CHROME` to an existing Chromium executable if needed. The main browser suite also supports `BROWSER=webkit` and `BROWSER=firefox` with the corresponding Playwright engine installed. Chromium tests refresh screenshots in `evidence/`.
 
-## Experiment 01 controls
+</details>
 
-Seed 188 starts after 16 genuine episodes and 36 further ticks. Pause and select any cell. The hollow circle is the start, the bright marker is the agent and the gold diamond is the goal. Use the separate Presets button beside the experiment selector for all 12 challenges. The pencil edits the maze. Reset returns to a paused start. Step, episode and generation controls advance the shared clock. The sliders open settings. Press Space with the page focused for playback and Escape to exit cinematic mode.
+<details>
+<summary><strong>Publish on GitHub Pages</strong></summary>
 
-On a phone swipe among the synchronized panels. The links under the chart open the reset, lineage, research and diagnostic views. The simulation pauses on inspection so the state stays available for examination. Resume with Play.
+Push the source tree to `main`. Under **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/ (root)**, then save. GitHub displays the site address once deployment finishes.
 
-Run `node tests/swipe.cjs` with the server running to test a horizontal touch gesture on the bundled maze canvas in Chromium.
+For a single-file site, copy `dist/index.html` to the root of a separate publishing branch as `index.html` and select that branch instead. Keep the [font license](OFL.txt) with any separately distributed font.
+
+</details>
+
+## Further reading
+
+[Experiment guide](EXPERIMENTS.md) · [Methodology](METHODOLOGY.md) · [Architecture](ARCHITECTURE.md) · [Version 3 measurement guide](V3.md)
