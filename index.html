@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>RSI Playground · The Self-Improving Maze</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="mark.svg" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <strong><img src="mark.svg" width="34" alt="" /> RSI Playground</strong
+        ><span class="divider"></span>
+        <div class="experiment-nav">
+          <button id="experimentMenu" aria-haspopup="dialog"></button>
+          <button id="presets" aria-haspopup="dialog">
+            <i>flask</i>Presets
+          </button>
+        </div>
+        <span class="grow"></span><button id="learn"><i>book</i>Learn</button
+        ><button id="method">Methodology</button
+        ><button id="export"><i>download</i>Export</button
+        ><span class="divider"></span
+        ><button id="theme" aria-label="Toggle theme"><i>sun</i></button>
+      </nav>
+    </header>
+    <main>
+      <section id="hero">
+        <canvas id="wave"></canvas>
+        <div>
+          <h1>Can AI get better at <em>getting better?</em></h1>
+          <p>
+            Watch AI agents learn to solve mazes, rewrite their learning
+            strategies and compete to discover better ways to improve
+            themselves.
+          </p>
+        </div>
+      </section>
+      <section class="box tools">
+        <button class="primary" id="play"></button>
+        <button id="step" title="Next step"><i>step</i></button
+        ><button id="episode" title="Next episode"><i>skip</i></button
+        ><button id="generation" title="Next generation"><i>fast</i></button
+        ><button id="reset" title="Reset experiment"><i>reset</i></button>
+        <select id="speed" aria-label="Simulation speed"></select
+        ><span class="divider"></span>
+        <button id="new"><i>shuffle</i>New maze</button
+        ><button id="edit" title="Edit maze"><i>pen</i></button>
+        <button id="seed"></button><span class="grow"></span
+        ><span id="live"></span><span class="divider"></span
+        ><button id="settings" title="Experiment settings">
+          <i>settings</i>
+        </button>
+      </section>
+      <section id="cards"></section>
+      <div id="dots"></div>
+      <div id="lower">
+        <section class="box">
+          <div class="heading">
+            <h2><i>chart</i>Performance</h2>
+            <select id="metric" aria-label="Performance metric"></select
+            ><button title="Chart options" id="options"><i>settings</i></button
+            ><button title="Expand chart" id="large"><i>expand</i></button>
+          </div>
+          <div id="legend"></div>
+          <canvas id="graph"></canvas>
+        </section>
+        <section class="box">
+          <div class="heading">
+            <h2><i>activity</i>Discovery timeline</h2>
+            <span id="status"></span
+            ><button id="history" title="All events"><i>expand</i></button>
+          </div>
+          <div id="feed"></div>
+        </section>
+      </div>
+      <footer>
+        <button id="intelligence"><i>reset</i>Intelligence Reset</button
+        ><button id="tree"><i>branch</i>Evolution tree</button
+        ><button id="research"><i>flask</i>Research mode</button
+        ><button id="cinema"><i>expand</i>Cinematic</button
+        ><button id="perf"><i>activity</i>Diagnostics</button>
+      </footer>
+    </main>
+    <dialog>
+      <div class="heading">
+        <h2 id="title"></h2>
+        <button id="close" aria-label="Close">✕</button>
+      </div>
+      <article></article>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <script src="engine.js"></script>
+    <script src="race.js"></script>
+    <script src="render.js"></script>
+    <script src="measures.js"></script>
+    <script src="runner.js"></script>
+    <script src="app.js"></script>
+    <script src="insights.js"></script>
+    <script src="lab.js"></script>
+    <script src="competition.js"></script>
+  </body>
+</html>

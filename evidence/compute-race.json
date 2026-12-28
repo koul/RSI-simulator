@@ -1,0 +1,1018 @@
+{
+  "results": {
+    "config": {
+      "fair": true,
+      "seed": 188,
+      "budget": 16000,
+      "length": 48,
+      "memory": true,
+      "recursive": true,
+      "adaptive": true
+    },
+    "vsLearner": {
+      "delta": 0.017756307838611794,
+      "interval": [
+        0.005960292108815416,
+        0.029156082338597167
+      ],
+      "ahead": 22
+    },
+    "vsStrategist": {
+      "delta": 0.02461610898159618,
+      "interval": [
+        0.0017703531930408846,
+        0.04826915080372793
+      ],
+      "ahead": 21
+    },
+    "recovered": 23,
+    "agents": [
+      {
+        "efficiency": 0.8503405238748133,
+        "wins": 48,
+        "work": 308596.2,
+        "optimization": 0
+      },
+      {
+        "efficiency": 0.6196660916991547,
+        "wins": 47.56666666666667,
+        "work": 633099.8333333334,
+        "optimization": 0
+      },
+      {
+        "efficiency": 0.6128062905561705,
+        "wins": 46.4,
+        "work": 633297.8333333334,
+        "optimization": 20909.333333333332
+      },
+      {
+        "efficiency": 0.6374223995377666,
+        "wins": 47.4,
+        "work": 631867.5333333333,
+        "optimization": 36528.86666666667
+      }
+    ]
+  },
+  "runs": [
+    {
+      "seed": 188,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 39.67530595840281,
+          "work": 351743,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 28.35845606059052,
+          "work": 628480,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 28.842129846966493,
+          "work": 635839,
+          "search": 19274
+        },
+        {
+          "wins": 45,
+          "points": 29.57527755181651,
+          "work": 638544,
+          "search": 34914
+        }
+      ],
+      "firstRecovery": 21,
+      "trials": 8,
+      "accepted": 2
+    },
+    {
+      "seed": 495,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 41.103676759685165,
+          "work": 334052,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 27.651286790217238,
+          "work": 643570,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 29.035019737820484,
+          "work": 613609,
+          "search": 20464
+        },
+        {
+          "wins": 47,
+          "points": 26.241576346625898,
+          "work": 643554,
+          "search": 51584
+        }
+      ],
+      "firstRecovery": 24,
+      "trials": 8,
+      "accepted": 3
+    },
+    {
+      "seed": 802,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 39.87366962400425,
+          "work": 278423,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 28.70387612745154,
+          "work": 609850,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 27.753891611728175,
+          "work": 637529,
+          "search": 23064
+        },
+        {
+          "wins": 48,
+          "points": 30.709823692792156,
+          "work": 588666,
+          "search": 32476
+        }
+      ],
+      "firstRecovery": null,
+      "trials": 7,
+      "accepted": 2
+    },
+    {
+      "seed": 1109,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 40.76130020470931,
+          "work": 311259,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 29.1944218600258,
+          "work": 598560,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 31.71150103073884,
+          "work": 601689,
+          "search": 23034
+        },
+        {
+          "wins": 48,
+          "points": 32.7064626116967,
+          "work": 598548,
+          "search": 35578
+        }
+      ],
+      "firstRecovery": null,
+      "trials": 6,
+      "accepted": 1
+    },
+    {
+      "seed": 1416,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 40.066099100774544,
+          "work": 326831,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 28.511819052322146,
+          "work": 659460,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 28.814203765149703,
+          "work": 656619,
+          "search": 19554
+        },
+        {
+          "wins": 48,
+          "points": 27.509992221397397,
+          "work": 659446,
+          "search": 41616
+        }
+      ],
+      "firstRecovery": 20,
+      "trials": 7,
+      "accepted": 1
+    },
+    {
+      "seed": 1723,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 41.21556913081839,
+          "work": 308477,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 29.042002864029946,
+          "work": 641360,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 29.684974238806742,
+          "work": 649379,
+          "search": 18984
+        },
+        {
+          "wins": 48,
+          "points": 30.353762067188708,
+          "work": 638176,
+          "search": 34606
+        }
+      ],
+      "firstRecovery": null,
+      "trials": 7,
+      "accepted": 0
+    },
+    {
+      "seed": 2030,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 41.63104577542625,
+          "work": 307611,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 29.627582833480293,
+          "work": 616115,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 31.219882360061465,
+          "work": 608919,
+          "search": 23404
+        },
+        {
+          "wins": 48,
+          "points": 31.01046151907306,
+          "work": 616101,
+          "search": 37916
+        }
+      ],
+      "firstRecovery": 16,
+      "trials": 7,
+      "accepted": 0
+    },
+    {
+      "seed": 2337,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 41.3222806813435,
+          "work": 297279,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 30.433718165475653,
+          "work": 658735,
+          "search": 0
+        },
+        {
+          "wins": 45,
+          "points": 28.930240657533297,
+          "work": 631794,
+          "search": 22484
+        },
+        {
+          "wins": 47,
+          "points": 30.523560146908135,
+          "work": 658721,
+          "search": 34336
+        }
+      ],
+      "firstRecovery": 18,
+      "trials": 7,
+      "accepted": 2
+    },
+    {
+      "seed": 2644,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 40.76439329527748,
+          "work": 292128,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 29.35066593583065,
+          "work": 632915,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 30.4119381834806,
+          "work": 643344,
+          "search": 14784
+        },
+        {
+          "wins": 45,
+          "points": 28.245945750309193,
+          "work": 632899,
+          "search": 43414
+        }
+      ],
+      "firstRecovery": 21,
+      "trials": 8,
+      "accepted": 2
+    },
+    {
+      "seed": 2951,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 40.74279597733997,
+          "work": 294408,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 28.862453142357182,
+          "work": 631850,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 29.771375350602877,
+          "work": 625149,
+          "search": 19544
+        },
+        {
+          "wins": 48,
+          "points": 29.95859078136374,
+          "work": 622886,
+          "search": 35826
+        }
+      ],
+      "firstRecovery": 18,
+      "trials": 7,
+      "accepted": 2
+    },
+    {
+      "seed": 3258,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 40.55724117863976,
+          "work": 314822,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 31.046555667950184,
+          "work": 650475,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 32.07864131694151,
+          "work": 634409,
+          "search": 14094
+        },
+        {
+          "wins": 48,
+          "points": 32.57522212428452,
+          "work": 650463,
+          "search": 26518
+        }
+      ],
+      "firstRecovery": 26,
+      "trials": 6,
+      "accepted": 2
+    },
+    {
+      "seed": 3565,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 41.229058617588315,
+          "work": 279138,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 32.369214464255286,
+          "work": 642320,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 32.91808891628735,
+          "work": 645589,
+          "search": 18654
+        },
+        {
+          "wins": 47,
+          "points": 29.82125990406469,
+          "work": 644166,
+          "search": 51686
+        }
+      ],
+      "firstRecovery": null,
+      "trials": 7,
+      "accepted": 2
+    },
+    {
+      "seed": 3872,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 40.88069529926201,
+          "work": 291357,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 29.031255030425605,
+          "work": 628870,
+          "search": 0
+        },
+        {
+          "wins": 35,
+          "points": 26.49295992278183,
+          "work": 599474,
+          "search": 23474
+        },
+        {
+          "wins": 48,
+          "points": 30.652905500818118,
+          "work": 638818,
+          "search": 33868
+        }
+      ],
+      "firstRecovery": 21,
+      "trials": 6,
+      "accepted": 1
+    },
+    {
+      "seed": 4179,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 40.24572847617036,
+          "work": 318504,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 28.9229461283235,
+          "work": 622410,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 30.91583003845952,
+          "work": 617759,
+          "search": 18314
+        },
+        {
+          "wins": 47,
+          "points": 31.782357483720936,
+          "work": 622398,
+          "search": 39358
+        }
+      ],
+      "firstRecovery": 17,
+      "trials": 6,
+      "accepted": 2
+    },
+    {
+      "seed": 4486,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 40.17831381437678,
+          "work": 328763,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 30.097882516729136,
+          "work": 647070,
+          "search": 0
+        },
+        {
+          "wins": 45,
+          "points": 22.16494273433789,
+          "work": 637784,
+          "search": 36804
+        },
+        {
+          "wins": 48,
+          "points": 32.34648112701429,
+          "work": 648508,
+          "search": 32868
+        }
+      ],
+      "firstRecovery": null,
+      "trials": 6,
+      "accepted": 1
+    },
+    {
+      "seed": 4793,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 40.52309052744554,
+          "work": 311518,
+          "search": 0
+        },
+        {
+          "wins": 46,
+          "points": 29.87342508427695,
+          "work": 605700,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 31.56259070312162,
+          "work": 604279,
+          "search": 17894
+        },
+        {
+          "wins": 48,
+          "points": 29.073388928257067,
+          "work": 605684,
+          "search": 45474
+        }
+      ],
+      "firstRecovery": null,
+      "trials": 8,
+      "accepted": 1
+    },
+    {
+      "seed": 5100,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 41.59753918281976,
+          "work": 275834,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 31.41097977895951,
+          "work": 602260,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 29.18842411987221,
+          "work": 652734,
+          "search": 19064
+        },
+        {
+          "wins": 47,
+          "points": 32.699577570600276,
+          "work": 609168,
+          "search": 35628
+        }
+      ],
+      "firstRecovery": 26,
+      "trials": 6,
+      "accepted": 2
+    },
+    {
+      "seed": 5407,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 41.01420786577458,
+          "work": 274690,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 30.836726864865295,
+          "work": 598710,
+          "search": 0
+        },
+        {
+          "wins": 40,
+          "points": 23.971118016730667,
+          "work": 613299,
+          "search": 23564
+        },
+        {
+          "wins": 48,
+          "points": 32.16097385618503,
+          "work": 607738,
+          "search": 30518
+        }
+      ],
+      "firstRecovery": 20,
+      "trials": 6,
+      "accepted": 0
+    },
+    {
+      "seed": 5714,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 41.33803706172046,
+          "work": 306749,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 28.741777180702385,
+          "work": 645500,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 31.223045602325367,
+          "work": 624614,
+          "search": 18174
+        },
+        {
+          "wins": 48,
+          "points": 32.26668632900343,
+          "work": 644468,
+          "search": 30368
+        }
+      ],
+      "firstRecovery": 16,
+      "trials": 6,
+      "accepted": 1
+    },
+    {
+      "seed": 6021,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 40.347994280427784,
+          "work": 291732,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 30.82494638522743,
+          "work": 620610,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 32.05645998599084,
+          "work": 597389,
+          "search": 16634
+        },
+        {
+          "wins": 47,
+          "points": 32.2773061164568,
+          "work": 605441,
+          "search": 32816
+        }
+      ],
+      "firstRecovery": 19,
+      "trials": 7,
+      "accepted": 0
+    },
+    {
+      "seed": 6328,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 40.75292282121582,
+          "work": 301466,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 31.103105820290242,
+          "work": 624220,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 32.619485068018626,
+          "work": 615519,
+          "search": 21564
+        },
+        {
+          "wins": 47,
+          "points": 32.284431361526195,
+          "work": 624210,
+          "search": 31410
+        }
+      ],
+      "firstRecovery": 25,
+      "trials": 5,
+      "accepted": 0
+    },
+    {
+      "seed": 6635,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 41.047461449017426,
+          "work": 305412,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 31.329478744533333,
+          "work": 654785,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 30.75962933317715,
+          "work": 643329,
+          "search": 22194
+        },
+        {
+          "wins": 48,
+          "points": 34.24586159909208,
+          "work": 637093,
+          "search": 32358
+        }
+      ],
+      "firstRecovery": 18,
+      "trials": 6,
+      "accepted": 1
+    },
+    {
+      "seed": 6942,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 40.79651835658415,
+          "work": 344691,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 29.241140841692655,
+          "work": 661100,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 31.155640384979193,
+          "work": 644619,
+          "search": 23744
+        },
+        {
+          "wins": 47,
+          "points": 26.91750267852118,
+          "work": 661086,
+          "search": 48296
+        }
+      ],
+      "firstRecovery": 19,
+      "trials": 7,
+      "accepted": 1
+    },
+    {
+      "seed": 7249,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 41.618122424093876,
+          "work": 320572,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 28.22506233652925,
+          "work": 655720,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 25.946880749948022,
+          "work": 660129,
+          "search": 20104
+        },
+        {
+          "wins": 48,
+          "points": 28.821676365422515,
+          "work": 655708,
+          "search": 31008
+        }
+      ],
+      "firstRecovery": 43,
+      "trials": 6,
+      "accepted": 1
+    },
+    {
+      "seed": 7556,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 40.49119066908974,
+          "work": 315621,
+          "search": 0
+        },
+        {
+          "wins": 46,
+          "points": 30.137723844422677,
+          "work": 649550,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 30.832988824816766,
+          "work": 683844,
+          "search": 18424
+        },
+        {
+          "wins": 46,
+          "points": 31.9139805999381,
+          "work": 651016,
+          "search": 30376
+        }
+      ],
+      "firstRecovery": null,
+      "trials": 7,
+      "accepted": 1
+    },
+    {
+      "seed": 7863,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 41.01969229191959,
+          "work": 323278,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 29.3699266285665,
+          "work": 647670,
+          "search": 0
+        },
+        {
+          "wins": 43,
+          "points": 23.148425772554045,
+          "work": 664779,
+          "search": 26774
+        },
+        {
+          "wins": 47,
+          "points": 28.529054212621457,
+          "work": 649586,
+          "search": 36736
+        }
+      ],
+      "firstRecovery": 33,
+      "trials": 7,
+      "accepted": 0
+    },
+    {
+      "seed": 8170,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 40.11288022860321,
+          "work": 322691,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 30.533206888770362,
+          "work": 657620,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 31.964635844967834,
+          "work": 665139,
+          "search": 19824
+        },
+        {
+          "wins": 48,
+          "points": 32.387693831840316,
+          "work": 651816,
+          "search": 34486
+        }
+      ],
+      "firstRecovery": 25,
+      "trials": 7,
+      "accepted": 3
+    },
+    {
+      "seed": 8477,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 41.07321603853227,
+          "work": 303241,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 30.243143349099572,
+          "work": 618320,
+          "search": 0
+        },
+        {
+          "wins": 46,
+          "points": 27.44865448202803,
+          "work": 639529,
+          "search": 22354
+        },
+        {
+          "wins": 48,
+          "points": 31.678602686919653,
+          "work": 614018,
+          "search": 34528
+        }
+      ],
+      "firstRecovery": 15,
+      "trials": 6,
+      "accepted": 1
+    },
+    {
+      "seed": 8784,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 41.45768467320548,
+          "work": 285412,
+          "search": 0
+        },
+        {
+          "wins": 47,
+          "points": 29.37741738040259,
+          "work": 630990,
+          "search": 0
+        },
+        {
+          "wins": 43,
+          "points": 27.071832289693297,
+          "work": 635579,
+          "search": 22914
+        },
+        {
+          "wins": 47,
+          "points": 27.981860261139918,
+          "work": 630974,
+          "search": 47554
+        }
+      ],
+      "firstRecovery": 17,
+      "trials": 8,
+      "accepted": 3
+    },
+    {
+      "seed": 9091,
+      "agents": [
+        {
+          "wins": 48,
+          "points": 41.05262261546262,
+          "work": 340184,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 29.866974278979416,
+          "work": 608200,
+          "search": 0
+        },
+        {
+          "wins": 48,
+          "points": 32.74562751096488,
+          "work": 615269,
+          "search": 18124
+        },
+        {
+          "wins": 48,
+          "points": 30.635980107785755,
+          "work": 606126,
+          "search": 27746
+        }
+      ],
+      "firstRecovery": 21,
+      "trials": 7,
+      "accepted": 1
+    }
+  ]
+}
