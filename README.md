@@ -7,9 +7,21 @@
   <a href="#try-an-experiment">Try an experiment</a>
 </p>
 
-[![Compute Race on maze 26 of 48. Four agents trace different routes through the same maze under a budget of 16,000 work units each.](evidence/compute-race.png)](evidence/compute-race.png)
+## Screenshots
+
+[Compute Race](evidence/compute-race.png) · [Maze Intelligence](evidence/maze-intelligence.png) · Open either image at full size
+
+### Compute Race
+
+![Compute Race — four agents racing on maze 26 of 48 with 16,000 work units each](https://raw.githubusercontent.com/koul/RSI-simulator/main/evidence/compute-race.png)
 
 **Maze 26, seed 188.** The Self-Improver reaches the goal in **62 steps**. The Learner takes **106**. Yet the Self-Improver still trails by **0.04 points** across the course. Can it close the gap before maze 48?
+
+### Maze Intelligence
+
+![Maze Intelligence — four agents exploring the same maze in episode 17, with steps, success rates and compute totals](https://raw.githubusercontent.com/koul/RSI-simulator/main/evidence/maze-intelligence.png)
+
+**Episode 17, seed 188.** The Learner and the Self-Improver have each taken 65 steps this episode. Their cumulative compute totals tell a different story. Select **Inspect Brain** to see what each agent learned along the way.
 
 ## Try an experiment
 
@@ -39,7 +51,7 @@ Pause and select a cell to inspect what each agent has learned. Use the pencil t
 - Advance one step, episode or generation at a time. **Reset** returns to a paused start. The seed 188 demo begins after 16 episodes and 36 additional ticks.
 - The experiment menu switches modes. **Presets** contains the 12 challenges within Maze Intelligence.
 
-[View Maze Intelligence](evidence/1440x900.png) · [Watch the demo](evidence/demo.mp4)
+[Watch the demo](evidence/demo.mp4)
 
 </details>
 
